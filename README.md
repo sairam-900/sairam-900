@@ -1,5 +1,5 @@
 # 💫 About Me:
-ECE undergraduate passionate about Software Development, Full-Stack Development, Cloud Computing, and AI. Skilled in Python, JavaScript, Node.js, AWS, Salesforce, IoT, and Embedded Systems.<br><br>I enjoy building real-world projects, learning new technologies, and solving problems through code. Currently focused on strengthening my development skills and exploring opportunities in software engineering.<br><br>🚀 Always learning, building, and growing.
+ECE undergraduate passionate about Software Development, Full-Stack Development, Cloud Computing, and AI. Skilled in Python, JavaScript, Node.js, Salesforce, IoT, and Embedded Systems.<br><br>I enjoy building real-world projects, learning new technologies, and solving problems through code. Currently focused on strengthening my development skills and exploring opportunities in software engineering.<br><br>🚀 Always learning, building, and growing.
 
 
 ## 🌐 Socials:
